@@ -6,5 +6,5 @@
     }
   ],
   "buildCommand": "npm run build:static",
-  "outputDirectory": "dist/client"
+  "outputDirectory": "dist"
 }
