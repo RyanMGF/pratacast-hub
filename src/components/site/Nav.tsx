@@ -1,4 +1,8 @@
 import { Link } from "@tanstack/react-router";
+import logo from "../../assets/logo-transparente.png";
+
+
+
 
 export function Nav() {
   const items = [
@@ -13,12 +17,12 @@ export function Nav() {
       <div className="mx-auto flex max-w-[1600px] items-stretch justify-between">
         <Link
           to="/"
-          className="flex items-center gap-3 border-r-[3px] border-ink px-6 py-5 md:px-8"
+          className="flex items-center gap-2 border-r-[3px] border-ink px-3 py-5 sm:gap-3 sm:px-6 md:px-8"
         >
-          <div className="flex h-7 w-7 items-center justify-center bg-ink">
-            <div className="h-3 w-3 bg-swiss-red" />
+          <div className="flex items-center justify-center rounded-full bg-ink p-0.5">
+            <img src={logo} alt="Logo do PrataCast" className="h-8 w-auto object-contain sm:h-10 md:h-12" />
           </div>
-          <span className="text-lg font-black tracking-tighter">PRATACAST</span>
+          <span className="text-sm font-black tracking-tighter sm:text-base md:text-lg">PRATACAST</span>
         </Link>
 
         <nav className="hidden items-stretch lg:flex">
@@ -39,15 +43,17 @@ export function Nav() {
         </nav>
 
         <a
-          href="#assistir"
-          className="flex items-center gap-3 border-l-[3px] border-ink bg-ink px-6 py-5 text-xs font-bold uppercase tracking-widest text-paper transition-colors duration-150 hover:bg-swiss-red md:px-8"
+          href="https://www.youtube.com/watch?v=cNALEXv9occ"
+          target="_blank"
+          className="flex items-center gap-1.5 border-l-[3px] border-ink bg-ink px-3 py-5 text-[10px] font-bold uppercase tracking-widest text-paper transition-colors duration-150 hover:bg-swiss-red sm:gap-2 sm:px-6 md:px-8"
         >
           <span className="flex gap-[2px]">
             <span className="eq-bar h-3 w-[2px] bg-paper" style={{ animationDelay: "0s" }} />
             <span className="eq-bar h-3 w-[2px] bg-paper" style={{ animationDelay: "0.15s" }} />
             <span className="eq-bar h-3 w-[2px] bg-paper" style={{ animationDelay: "0.3s" }} />
           </span>
-          Ao vivo · EP 047
+          <span className="hidden sm:inline">Ao vivo · EP 01</span>
+          <span className="sm:hidden">EP 01</span>
         </a>
       </div>
     </header>
