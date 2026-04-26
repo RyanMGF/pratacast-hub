@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "build:static": "vite build --mode production --outDir dist && copy index.html dist\\ && xcopy dist\\client\\assets dist\\assets /E /I /Y",
+    "build:static": "node scripts/build-static.js",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
